@@ -1,0 +1,2 @@
+# UAV-R21-B-radar-over-CAN-only-FF-frames-no-object-data-despite-valid-CAN-levels
+UAV-R21-B radar over CAN using MCP2515 (8 MHz, 500 kbps). Radar powered with 12 V, gets warm. CAN_H/L ~2.5 V idle, 120 Ω termination present. MCP2515 in normal mode. I receive frames but mostly ID 0xDFFFFFFF / 0x1FFFFFFF with DLC=15 and FF data. No change when objects move. Does this radar need an activation frame or special init? 
